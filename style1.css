@@ -1,0 +1,30 @@
+#top{
+    background-color: rgb(25, 25, 77);
+    height: 80px;
+}
+#bottom{
+    background-color: rgb(18, 18, 57);
+    height: 350px;
+}
+.line{
+    display: inline-block;
+    border-bottom: 1px rgb(210, 252, 4) solid;
+    padding: 7px;
+    padding-left: 2px;
+}
+.links{
+    line-height: 10px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+span{
+    margin-bottom: 20px;
+}
+a:hover{
+    color:  rgb(115, 97, 208);
+}
+#yellow:hover{
+    color: yellow;
+}
